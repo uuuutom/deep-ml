@@ -1,0 +1,11 @@
+def distance(a, b):
+    # a, b: points as lists, e.g. [0, 0] and [3, 4]
+    # return how far apart they are
+    tot_dist = 0
+    for i in range(len(a)):
+        temp_dist = (a[i]-b[i]) ** 2
+        if(temp_dist<0):
+            temp_dist *= -1
+        tot_dist += temp_dist
+    tot_dist = tot_dist**(1/2)
+    return tot_dist

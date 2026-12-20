@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:55:17.428Z",
+  "generated_at": "2026-12-20T16:02:14.289Z",
   "items": {
     "intuition:match-score": {
       "kind": "intuition",
@@ -152,6 +152,19 @@
       "last_pushed_at": "2026-12-20T15:55:16.642Z",
       "language": "python",
       "lines": 7
+    },
+    "intuition:as-the-crow-flies": {
+      "kind": "intuition",
+      "id": "as-the-crow-flies",
+      "title": "As the crow flies",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/as-the-crow-flies",
+      "path": "intuition/as-the-crow-flies-as-the-crow-flies",
+      "first_solved_at": "2026-12-20T16:02:13.522Z",
+      "last_pushed_at": "2026-12-20T16:02:13.522Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
